@@ -13,7 +13,7 @@ If any term in this policy is unclear, or if you want to exercise any of the rig
 
 Placy is operated by an individual developer:
 
-- **Name:** Basil Kotov
+- **Name:** Vasilii Kotov
 - **Jurisdiction:** Portugal
 - **Contact:** support@aroundstudio.io
 
@@ -194,21 +194,3 @@ We may update this Privacy Policy from time to time. The "Effective date" at the
 For any privacy-related question, request, or complaint:
 
 **support@aroundstudio.io**
-
----
-
-## Notes for the developer (remove before publishing)
-
-Things to double-check before the policy goes live:
-
-- Effective date + "Last updated" at the top (bump whenever the document changes).
-- Confirm the legal name "Basil Kotov" matches the Apple Developer account that ships the app; if the App Store Connect account uses a different legal spelling, use that one.
-
-This document should stay consistent with the **App Privacy** answers in App Store Connect. Based on this policy, the expected App Privacy labels are:
-
-- **Identifiers:** User ID — linked to user (backend account, Firebase installation ID).
-- **Contact Info:** Email Address — linked to user (Sign in with Apple; may be a private relay email).
-- **User Content:** Photos — linked to user (uploaded for 3D generation). Other User Content — linked to user (custom object names).
-- **Purchases:** Purchase History — linked to user (IAP records).
-- **Usage Data:** Product Interaction — linked to user (Firebase Analytics).
-- **Diagnostics:** Crash Data, Performance Data — not linked to user (via Apple's opt-in diagnostics sharing).
